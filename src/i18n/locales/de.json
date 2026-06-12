@@ -1,0 +1,655 @@
+{
+  "nav": {
+    "features": "Funktionen",
+    "pricing": "Preise",
+    "faq": "FAQ",
+    "contact": "Kontakt",
+    "login": "Anmelden",
+    "startTrial": "Kostenlos testen",
+    "bookDemo": "Demo buchen",
+    "howItWorks": "So funktioniert es",
+    "problem": "Problem",
+    "solution": "Losung",
+    "useCase": "Anwendungsfall",
+    "functionalities": "Funktionen"
+  },
+  "hero": {
+    "badge": "AI Hotel Operating System",
+    "title": "Das digitale Gehirn ",
+    "titleHighlight": "deines Hotels",
+    "subtitle": "Nicht nur ein PMS, sondern ein komplettes Ökosystem, das für dich verkauft, organisiert und kommuniziert. Verwandle deine Rezeption in eine automatisierte Buchungsmaschine, 24/7 verfügbar auf WhatsApp, Web und Telefon.",
+    "trustSetup": "Einrichtung in 7–14 Tagen",
+    "trustNoTech": "Regelbasierte Steuerung",
+    "trustCentral": "Persönlicher Support",
+    "trustModern": "Keine technischen Kenntnisse nötig"
+  },
+  "problem": {
+    "label": "Das Problem",
+    "title": "Manuelle Reservierungsverwaltung kostet Zeit und Geld",
+    "subtitle": "Wenn Nachrichten, Anrufe und Kalender nicht vereinheitlicht sind, entstehen Fehler, verlorene Buchungen und operativer Stress.",
+    "items": {
+      "reservations": {
+        "title": "Fragmentierte Kommunikation",
+        "desc": "Nachrichten auf 3 Kanälen + verpasste Anrufe an der Rezeption."
+      },
+      "overbooking": {
+        "title": "Überbuchungsrisiko",
+        "desc": "Manueller Kalender im Notizbuch, keine Echtzeit-Synchronisation."
+      },
+      "manual": {
+        "title": "Häufige menschliche Fehler",
+        "desc": "Verspätete Bestätigungen, Fehler bei Anzahlung/Rechnungsstellung."
+      },
+      "communication": {
+        "title": "Verpasste Anrufe an der Rezeption",
+        "desc": "Gäste rufen an und erreichen niemanden — Buchungen gehen verloren."
+      },
+      "visibility": {
+        "title": "Abhängigkeit von externen Plattformen",
+        "desc": "OTAs nehmen Provision und du hast keine direkte Kontrolle."
+      },
+      "tools": {
+        "title": "Zeitverlust durch repetitive Aufgaben",
+        "desc": "Jede Reservierung = 5-10 Minuten manuelle Arbeit."
+      }
+    }
+  },
+  "solution": {
+    "label": "Die Lösung: OctoCore",
+    "title": "Das zentrale System, das dein Hotel steuert",
+    "subtitle": "OctoCore vereint Hotelmanagement (PMS) mit konversationeller Künstlicher Intelligenz. Das Ergebnis? Gäste erhalten sofortige Antworten, Buchungen bestätigen sich selbst und du hast volle Kontrolle in einem intuitiven Dashboard.",
+    "items": {
+      "reservations": {
+        "title": "Ein Posteingang für alle Kanäle",
+        "desc": "WhatsApp, Website, E-Mail und Telefon — zentralisiert."
+      },
+      "calendar": {
+        "title": "Reservierung → Kalender → Bestätigung",
+        "desc": "Bei Bestätigung blockiert OctoCore die Verfügbarkeit und sendet die Bestätigung."
+      },
+      "guests": {
+        "title": "Klare Regeln. Volle Kontrolle.",
+        "desc": "Du legst die Richtlinien fest, OctoCore wendet sie konsequent an."
+      },
+      "rooms": {
+        "title": "Zimmerkontrolle",
+        "desc": "Status, Preise und Verfügbarkeit immer aktuell."
+      },
+      "inbox": {
+        "title": "Kommunikationszentrale",
+        "desc": "Ein Posteingang für alle Anfragen."
+      },
+      "reports": {
+        "title": "Berichte & Analysen",
+        "desc": "Auslastungstrends und Umsatzeinblicke."
+      }
+    },
+    "chatDemo": {
+      "title": "KI-Rezeption integriert in OctoCore",
+      "subtitle": "Verfügbar 24/7 auf WhatsApp, Website und Telefon.",
+      "guestMsg": "Hallo! Haben Sie ein Doppelzimmer für den 12.–14. Januar? Wir sind 2 Personen.",
+      "aiReply": "Hallo! Ich prüfe die Verfügbarkeit. Für den 12.–14. Januar haben wir:\n• Standard Doppel — 85€/Nacht\n• Deluxe Doppel — 105€/Nacht\nMöchten Sie buchen? Ich kann einen Anzahlungslink senden.",
+      "lockCalendar": "Blockiert den Kalender",
+      "generateDocs": "Erstellt Dokumente",
+      "sendConfirm": "Sendet Bestätigungen",
+      "followRules": "Befolgt die Regeln"
+    },
+    "benefits": {
+      "benefit1": "24/7 Antwort → weniger verlorene Buchungen",
+      "benefit2": "Einheitlicher Kalender → keine Überschneidungen",
+      "benefit3": "Automatische Nachrichten → weniger Stress",
+      "benefit4": "Konsistente Rechnungsstellung → weniger Fehler"
+    }
+  },
+  "howItWorks": {
+    "label": "So funktioniert's",
+    "title": "So funktioniert's, end-to-end",
+    "subtitle": "Eine einfache Anfrage wird zur finalisierten Reservierung — ohne Zeitverlust.",
+    "steps": {
+      "setup": {
+        "title": "Gast schreibt oder ruft an",
+        "desc": "Gast fragt oder ruft an. Die KI übernimmt sofort."
+      },
+      "manage": {
+        "title": "KI antwortet sofort",
+        "desc": "Antwortet sofort, stellt die richtigen Fragen."
+      },
+      "operate": {
+        "title": "Prüft Verfügbarkeit",
+        "desc": "Prüft Live-Verfügbarkeit plus Regeln: Anzahlung, Richtlinien."
+      },
+      "monitor": {
+        "title": "Erstellt die Reservierung",
+        "desc": "Reservierung wird erstellt, Kalender blockiert, Daten gespeichert."
+      }
+    }
+  },
+  "features": {
+    "label": "Funktionen",
+    "title": "Alles was du brauchst. Nichts was du nicht brauchst.",
+    "pageTitle": "Alles was dein Hotel braucht",
+    "pageSubtitle": "Ein komplettes Toolkit für modernen Hotelbetrieb.",
+    "items": {
+      "dashboard": {
+        "title": "Dashboard",
+        "desc": "KPIs, Aktivität und Schnellaktionen."
+      },
+      "reservations": {
+        "title": "Reservierungen",
+        "desc": "Vollständiger Buchungszyklus."
+      },
+      "calendar": {
+        "title": "Kalender",
+        "desc": "Visuelle Zimmerplanung."
+      },
+      "rooms": {
+        "title": "Zimmer",
+        "desc": "Inventar, Preise und Verfügbarkeit."
+      },
+      "guests": {
+        "title": "Gäste",
+        "desc": "CRM mit Profilen und Historie."
+      },
+      "inbox": {
+        "title": "Zentraler Kommunikations-Hub (Facebook, WhatsApp, Instagram, TikTok)",
+        "desc": "Zentralisierte Kommunikation."
+      },
+      "reports": {
+        "title": "Berichte",
+        "desc": "Auslastung, Umsatz und Grafiken."
+      },
+      "settings": {
+        "title": "Einstellungen. Objektprofil und KI-Agent-Einstellungen",
+        "desc": "Objektprofil und Teamkonfiguration."
+      },
+      "subscription": {
+        "title": "Abonnement",
+        "desc": "Planverwaltung und Abrechnung."
+      }
+    },
+    "readyTitle": "Bereit loszulegen?",
+    "readySubtitle": "Teste OctoCore 14 Tage kostenlos."
+  },
+  "caseStudy": {
+    "label": "FALLSTUDIE",
+    "title": "Vila Cochilia Costinești",
+    "subtitle": "Messbare Ergebnisse: Vom Chaos zur Skalierbarkeit",
+    "hotelType": "Pension 15 Zimmer – Küste",
+    "timeframe": "ZEIT: 30 TAGE",
+    "headline": "Maximale Effizienz: Sofortige Antwort und null verlorene Buchungen",
+    "before": {
+      "label": "VORHER",
+      "item1": "Manueller Kalender im Notizbuch",
+      "item2": "Nachrichten über mehrere Kanäle + verpasste Anrufe",
+      "item3": "Verspätete Bestätigungen und Fehler",
+      "item4": ""
+    },
+    "after": {
+      "label": "NACHHER",
+      "item1": "KI bearbeitet Anfragen 24/7",
+      "item2": "Einheitlicher digitaler Kalender (keine Überschneidungen)",
+      "item3": "Automatische Bestätigungen und klare Regeln",
+      "item4": ""
+    },
+    "impact": {
+      "label": "ERGEBNIS",
+      "item1": "Antwortzeit: 45 Min → 3 Sekunden",
+      "item2": "Direktbuchungen: +22 % (ohne OTA-Provision)",
+      "item3": "Rezeption von Routinearbeit befreit",
+      "item4": ""
+    },
+    "demoCta": {
+      "title": "Möchtest du eine Fallstudie für dein Objekt?",
+      "desc": "Im Demo führen wir ein Mini-Audit der Kanäle und des Nachrichtenvolumens durch, um einen personalisierten Automatisierungsablauf vorzuschlagen."
+    },
+    "metrics": {
+      "adminTime": "Weniger Verwaltungszeit",
+      "guestResponse": "Schnellere Gästeantwort",
+      "conflicts": "Weniger Buchungskonflikte",
+      "visibility": "Auslastungsübersicht"
+    },
+    "quote": "OctoCore hat unsere Tabellen und drei verschiedene Tools ersetzt.",
+    "author": "— Maria Santos, Grand Azure Resort"
+  },
+  "pricing": {
+    "label": "Preise",
+    "title": "Preise",
+    "subtitle": "14 Tage kostenlos. Keine Kreditkarte nötig.",
+    "popular": "Beliebteste",
+    "comparison": "Planvergleich",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "desc": "Perfekt für kleine Pensionen."
+      },
+      "pro": {
+        "name": "Pro",
+        "desc": "Für wachsende Hotels."
+      },
+      "business": {
+        "name": "Business",
+        "desc": "Für etablierte Objekte."
+      }
+    },
+    "perMonth": "/Monat"
+  },
+  "faq": {
+    "label": "FAQ",
+    "title": "Häufige Fragen",
+    "pageTitle": "Häufig gestellte Fragen",
+    "pageSubtitle": "Alles was du über OctoCore wissen musst.",
+    "stillQuestions": "Noch Fragen?",
+    "items": {
+      "small": {
+        "q": "Ist OctoCore für kleine Hotels geeignet?",
+        "a": "Absolut. Für kleine und mittlere Gastgewerbebetriebe."
+      },
+      "centralized": {
+        "q": "Kann ich alle Reservierungen an einem Ort verwalten?",
+        "a": "Ja. OctoCore zentralisiert Buchungen aus allen Quellen."
+      },
+      "mobile": {
+        "q": "Funktioniert es auf dem Handy?",
+        "a": "Vollständig responsive."
+      },
+      "upgrade": {
+        "q": "Kann ich den Plan ändern?",
+        "a": "Jederzeit ohne Bindung."
+      },
+      "setup": {
+        "q": "Ist die Einrichtung kompliziert?",
+        "a": "Die meisten sind in 30 Minuten startklar."
+      },
+      "tracking": {
+        "q": "Kann ich Gäste einfach verfolgen?",
+        "a": "Echtzeit-Zimmerübersicht und vollständiges CRM."
+      },
+      "support": {
+        "q": "Welchen Support bieten Sie?",
+        "a": "Alle Pläne beinhalten E-Mail-Support."
+      },
+      "security": {
+        "q": "Sind meine Daten sicher?",
+        "a": "Alle Daten sind verschlüsselt."
+      }
+    }
+  },
+  "cta": {
+    "title": "Bereit deinen Hotelbetrieb zu vereinfachen?",
+    "subtitle": "Schließe dich hunderten Hotels an.",
+    "talkSales": "Mit dem Vertrieb sprechen"
+  },
+  "contact": {
+    "title": "Kontakt aufnehmen",
+    "subtitle": "Frage oder Demo vereinbaren?",
+    "formTitle": "Nachricht senden",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "email": "E-Mail",
+    "hotelName": "Hotelname",
+    "message": "Nachricht",
+    "messagePlaceholder": "Erzählen Sie uns von Ihrem Hotel...",
+    "send": "Nachricht senden",
+    "infoTitle": "Kontaktinformationen",
+    "phone": "Telefon",
+    "address": "Adresse",
+    "demoTitle": "Demo buchen",
+    "demoDesc": "OctoCore in Aktion sehen.",
+    "scheduleDemo": "Demo vereinbaren"
+  },
+  "auth": {
+    "welcomeBack": "Willkommen zurück",
+    "signInSubtitle": "Anmelden um fortzufahren",
+    "signIn": "Anmelden",
+    "signingIn": "Anmeldung...",
+    "forgotPassword": "Passwort vergessen?",
+    "noAccount": "Noch kein Konto?",
+    "startTrial": "Kostenlos testen",
+    "trialTitle": "Kostenlose Testphase starten",
+    "trialSubtitle": "14 Tage kostenlos. Keine Kreditkarte.",
+    "createAccount": "Konto erstellen",
+    "creatingAccount": "Wird erstellt...",
+    "hasAccount": "Bereits ein Konto?",
+    "trialFree": "14 Tage kostenlos",
+    "noCreditCard": "Keine Kreditkarte",
+    "cancelAnytime": "Jederzeit kündbar",
+    "workEmail": "Geschäfts-E-Mail",
+    "password": "Passwort",
+    "createPassword": "Passwort erstellen",
+    "backToHome": "Zurück zur Startseite",
+    "firstName": "Vorname",
+    "lastName": "Nachname",
+    "hotelName": "Hotelname"
+  },
+  "footer": {
+    "tagline": "Die moderne Hotelverwaltungsplattform für Gastgewerbeprofis.",
+    "product": "Produkt",
+    "company": "Unternehmen",
+    "connect": "Verbinden",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "dashboard": {
+    "admin": {
+      "title": "Admin-Dashboard",
+      "description": "Systemübersicht",
+      "totalClients": "Gesamtkunden",
+      "activeSubs": "Aktive Abonnements",
+      "mrr": "MRR",
+      "churnRate": "Abwanderungsrate",
+      "mrrChart": "Monatlich wiederkehrende Einnahmen",
+      "planDist": "Planverteilung",
+      "recentActivity": "Letzte Aktivität",
+      "clientOverview": "Kundenübersicht",
+      "suspended": "Gesperrte Kunden",
+      "activeTrials": "Aktive Testphasen",
+      "uptime": "Verfügbarkeit (30 Tage)"
+    },
+    "hotel": {
+      "title": "Dashboard",
+      "welcome": "Willkommen zurück, Maria.",
+      "todayArrivals": "Ankünfte heute",
+      "todayDepartures": "Abreisen heute",
+      "currentGuests": "Aktuelle Gäste",
+      "occupancyRate": "Auslastungsrate",
+      "pendingRes": "Ausstehende Reservierungen",
+      "unreadMsg": "Ungelesene Nachrichten",
+      "monthlyRev": "Monatlicher Umsatz",
+      "totalRooms": "Zimmer gesamt",
+      "newRes": "Neue Reservierung",
+      "viewCalendar": "Kalender ansehen",
+      "manageRooms": "Zimmer verwalten",
+      "viewReports": "Berichte ansehen",
+      "occupancyTrend": "Auslastungstrend",
+      "recentActivity": "Letzte Aktivität",
+      "upcomingRes": "Kommende Reservierungen",
+      "viewAll": "Alle anzeigen"
+    }
+  },
+  "common": {
+    "search": "Suchen",
+    "filter": "Filtern",
+    "export": "Exportieren",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "view": "Ansehen",
+    "add": "Hinzufügen",
+    "create": "Erstellen",
+    "status": "Status",
+    "actions": "Aktionen",
+    "all": "Alle",
+    "name": "Name",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "notes": "Notizen",
+    "signOut": "Abmelden",
+    "settings": "Einstellungen",
+    "darkMode": "Dunkelmodus",
+    "lightMode": "Hellmodus",
+    "language": "Sprache"
+  },
+  "modules": {
+    "clients": "Kunden",
+    "subscriptions": "Abonnements",
+    "auditTrail": "Prüfprotokoll",
+    "inbox": "Posteingang",
+    "reservations": "Reservierungen",
+    "calendar": "Kalender",
+    "rooms": "Zimmer",
+    "guests": "Gäste",
+    "reports": "Berichte",
+    "subscription": "Abonnement"
+  },
+  "admin": {
+    "nav": {
+      "administration": "Verwaltung",
+      "dashboard": "Dashboard",
+      "clients": "Kunden",
+      "subscriptions": "Abonnements",
+      "auditTrail": "Prüfprotokoll",
+      "settings": "Einstellungen",
+      "leads": "Leads",
+      "microPages": "Micro-Seiten"
+    },
+    "clients": {
+      "title": "Kunden",
+      "description": "Alle Hotelkunden verwalten",
+      "addClient": "Kunde hinzufügen",
+      "addNewClient": "Neuen Kunden hinzufügen",
+      "editClient": "Kunde bearbeiten",
+      "hotelName": "Hotelname",
+      "ownerName": "Inhabername",
+      "plan": "Plan",
+      "propertySize": "Größe (Zimmer)",
+      "createClient": "Kunde erstellen",
+      "saveChanges": "Änderungen speichern",
+      "searchClients": "Kunden suchen...",
+      "allStatus": "Alle Status",
+      "allPlans": "Alle Pläne",
+      "hotel": "Hotel",
+      "owner": "Inhaber",
+      "rooms": "Zimmer",
+      "created": "Erstellt",
+      "suspend": "Sperren",
+      "activate": "Aktivieren",
+      "upgradePlan": "Plan upgraden",
+      "noClients": "Noch keine Kunden. Fügen Sie den ersten hinzu.",
+      "noMatch": "Keine Kunden entsprechen den Filtern.",
+      "active": "Aktiv",
+      "trialing": "Testphase",
+      "pastDue": "Überfällig",
+      "suspended": "Gesperrt",
+      "lastActive": "Zuletzt aktiv"
+    },
+    "subscriptions": {
+      "title": "Abonnements & Abrechnung",
+      "description": "Pläne und Abrechnungsstatus verwalten",
+      "activeSubs": "Aktive Abonnements",
+      "totalClients": "Kunden gesamt",
+      "fromActive": "Von {{count}} aktiven",
+      "trialsActive": "Aktive Testphasen",
+      "convertToPaid": "Zu bezahlt konvertieren",
+      "noneCurrently": "Derzeit keine",
+      "pastDue": "Überfällig",
+      "requireAction": "{{count}} erfordern Aktion",
+      "allGood": "Alles gut",
+      "activePlans": "Aktive Pläne",
+      "subscribers": "Abonnent",
+      "subscribersPlural": "Abonnenten",
+      "allSubscriptions": "Alle Abonnements",
+      "client": "Kunde",
+      "owner": "Inhaber",
+      "plan": "Plan",
+      "amount": "Betrag",
+      "since": "Seit",
+      "noSubs": "Noch keine Abonnements.",
+      "noMatch": "Keine Abonnements entsprechen den Filtern."
+    },
+    "audit": {
+      "title": "Prüfprotokoll",
+      "description": "Systemprotokolle und Rückverfolgbarkeit",
+      "searchLogs": "Protokolle suchen...",
+      "allTypes": "Alle Typen",
+      "adminActions": "Admin-Aktionen",
+      "subscriptions": "Abonnements",
+      "authEvents": "Auth-Ereignisse",
+      "errors": "Fehler",
+      "conversions": "Konversionen",
+      "all": "Alle",
+      "timestamp": "Zeitstempel",
+      "type": "Typ",
+      "actor": "Akteur",
+      "action": "Aktion",
+      "target": "Ziel",
+      "metadata": "Metadaten",
+      "noLogs": "Noch keine Protokolle. Aktionen werden automatisch aufgezeichnet.",
+      "noMatch": "Keine Protokolle entsprechen den Filtern."
+    },
+    "settings": {
+      "title": "Einstellungen",
+      "description": "Plattformweite Konfiguration",
+      "general": "Allgemein",
+      "branding": "Branding",
+      "billingConfig": "Abrechnungsconfig",
+      "notifications": "Benachrichtigungen",
+      "generalConfig": "Allgemeine Konfiguration",
+      "platformName": "Plattformname",
+      "supportEmail": "Support-E-Mail",
+      "defaultLanguage": "Standardsprache",
+      "maintenanceMode": "Wartungsmodus",
+      "maintenanceDesc": "Öffentlichen Zugang vorübergehend deaktivieren",
+      "platformBranding": "Plattform-Branding",
+      "logoUrl": "Logo-URL",
+      "faviconUrl": "Favicon-URL",
+      "primaryColor": "Primärfarbe",
+      "accentColor": "Akzentfarbe",
+      "billingConfiguration": "Abrechnungskonfiguration",
+      "currency": "Währung",
+      "trialDuration": "Testdauer (Tage)",
+      "autoSuspend": "Auto-Sperrung bei Zahlungsfehler",
+      "autoSuspendDesc": "Nach 3 fehlgeschlagenen Versuchen",
+      "paymentReminders": "Zahlungserinnerungen senden",
+      "paymentRemindersDesc": "3 Tage vor Verlängerung",
+      "notificationSettings": "Benachrichtigungseinstellungen",
+      "newSignup": "Neue Kundenregistrierung",
+      "subUpgrade": "Abonnement-Upgrade",
+      "paymentFailed": "Zahlung fehlgeschlagen",
+      "trialExpiring": "Testphase läuft ab",
+      "clientSuspended": "Kunde gesperrt",
+      "saveChanges": "Änderungen speichern"
+    }
+  },
+  "hotelNav": {
+    "management": "Hotelverwaltung",
+    "dashboard": "Dashboard",
+    "inbox": "Posteingang",
+    "reservations": "Reservierungen",
+    "calendar": "Kalender",
+    "rooms": "Zimmer",
+    "guests": "Gäste",
+    "reports": "Berichte",
+    "settings": "Einstellungen",
+    "subscription": "Abonnement",
+    "microPage": "Micro-Seite",
+    "searchPlaceholder": "Reservierungen, Gäste, Zimmer suchen...",
+    "hotelSettings": "Hoteleinstellungen",
+    "signOut": "Abmelden"
+  },
+  "microPage": {
+    "title": "Micro-Seite",
+    "description": "Verwalten Sie Ihre öffentliche Mini-Website und den KI-Rezeptionisten.",
+    "getStarted": "Loslegen",
+    "getStartedDesc": "Erstellen Sie Ihre öffentliche Seite, um Ihr Unternehmen zu bewerben, Reservierungsanfragen zu generieren und einen KI-Rezeptionisten rund um die Uhr Besucherfragen beantworten zu lassen.",
+    "createPage": "Micro-Seite erstellen",
+    "creating": "Wird erstellt...",
+    "tabs": {
+      "overview": "Übersicht",
+      "builder": "Baukasten",
+      "ai": "KI-Wissen",
+      "reservation": "Reservierungen",
+      "preview": "Vorschau",
+      "publish": "Veröffentlichen"
+    },
+    "overview": {
+      "status": "Status",
+      "publicUrl": "Öffentliche URL",
+      "lastUpdated": "Zuletzt aktualisiert",
+      "published": "Veröffentlicht",
+      "notYet": "Noch nicht",
+      "quickActions": "Schnellaktionen",
+      "copyLink": "Link kopieren",
+      "linkCopied": "Link kopiert!",
+      "preview": "Vorschau",
+      "views": "Aufrufe",
+      "leads": "Leads",
+      "analyticsSoon": "Analysen bald verfügbar"
+    },
+    "builder": {
+      "description": "Aktivieren, sortieren und bearbeiten Sie Ihre Seitenabschnitte.",
+      "save": "Speichern",
+      "saving": "Speichern...",
+      "collapse": "Einklappen",
+      "edit": "Bearbeiten",
+      "heroTitle": "Titel",
+      "heroSubtitle": "Untertitel",
+      "ctaText": "CTA-Text",
+      "imageUrl": "Bild-URL",
+      "aboutLabel": "Über Ihr Unternehmen",
+      "roomsLabel": "Zimmer / Angebote (eins pro Zeile: Name | Beschreibung | Preis)",
+      "amenitiesLabel": "Ausstattung (kommagetrennt)",
+      "galleryLabel": "Galerie-Bild-URLs (eine pro Zeile)",
+      "policiesLabel": "Richtlinien",
+      "faqLabel": "FAQs (F | A, eine pro Zeile)",
+      "emailLabel": "E-Mail",
+      "phoneLabel": "Telefon",
+      "addressLabel": "Adresse",
+      "aiChatNote": "Das KI-Chat-Widget wird automatisch auf Ihrer Seite eingefügt. Konfigurieren Sie es im Tab KI-Wissen.",
+      "noEditableFields": "Keine bearbeitbaren Felder für diesen Abschnitt."
+    },
+    "ai": {
+      "description": "Definieren Sie, was Ihr KI-Rezeptionist weiß.",
+      "syncFromPage": "Von Seite synchronisieren",
+      "synced": "Seiteninhalt mit KI-Wissen synchronisiert!",
+      "structuredInfo": "Strukturierte Infos",
+      "businessDescription": "Geschäftsbeschreibung",
+      "location": "Standort",
+      "amenities": "Ausstattung (kommagetrennt)",
+      "roomTypes": "Zimmertypen (kommagetrennt)",
+      "pricingInfo": "Preisinformationen",
+      "checkInTime": "Check-in-Zeit",
+      "checkOutTime": "Check-out-Zeit",
+      "policies": "Richtlinien",
+      "contactInfo": "Kontaktinformationen",
+      "freeTextTitle": "Freitext-Wissen",
+      "freeTextPlaceholder": "Beschreiben Sie Ihr Unternehmen in eigenen Worten. Die KI nutzt diese Informationen zur Beantwortung von Fragen...",
+      "aiBehavior": "KI-Verhalten",
+      "tone": "Tonfall",
+      "toneFriendly": "Freundlich",
+      "toneProfessional": "Professionell",
+      "responseStyle": "Antwortstil",
+      "styleShort": "Kurz & knapp",
+      "styleDetailed": "Ausführlich",
+      "salesIntent": "Verkaufsabsicht",
+      "salesLow": "Niedrig",
+      "salesMedium": "Mittel",
+      "salesHigh": "Hoch"
+    },
+    "reservation": {
+      "description": "Konfigurieren Sie, wie KI und Formular Reservierungsanfragen erfassen.",
+      "fieldsTitle": "Zu erfassende Felder",
+      "required": "Pflichtfeld",
+      "confirmationTitle": "Bestätigungsnachricht",
+      "whatsappTitle": "WhatsApp-Nummer",
+      "whatsappDesc": "Ländervorwahl angeben (z.B. +49123456789). Ein WhatsApp-Button erscheint auf Ihrer Seite.",
+      "fieldName": "Gastname",
+      "fieldEmail": "E-Mail",
+      "fieldPhone": "Telefon",
+      "fieldDates": "Check-in / Check-out Daten",
+      "fieldGuests": "Anzahl Gäste",
+      "fieldNotes": "Notizen / Sonderwünsche"
+    },
+    "preview": {
+      "desktop": "Desktop",
+      "mobile": "Mobil"
+    },
+    "publish": {
+      "customUrl": "Eigene URL",
+      "save": "Speichern",
+      "pathReserved": "Dieser Pfad ist reserviert",
+      "pathTaken": "Dieser Pfad ist bereits vergeben",
+      "pathInvalid": "Nur Kleinbuchstaben, Zahlen und Bindestriche erlaubt",
+      "pathMinLength": "Mindestens 2 Zeichen",
+      "pathPreview": "Vorschau",
+      "publishedStatus": "Veröffentlicht",
+      "draftStatus": "Entwurf",
+      "lastPublished": "Zuletzt veröffentlicht",
+      "unpublish": "Zurückziehen",
+      "publishPage": "Seite veröffentlichen",
+      "publishing": "Veröffentlichen...",
+      "copied": "Kopiert!"
+    }
+  }
+}

@@ -1,0 +1,692 @@
+{
+  "nav": {
+    "features": "Functionalitati",
+    "pricing": "Preturi",
+    "faq": "Intrebari frecvente",
+    "contact": "Contact",
+    "login": "Autentificare",
+    "startTrial": "Incepe gratuit",
+    "bookDemo": "Solicita demo",
+    "howItWorks": "Cum functioneaza",
+    "problem": "Problema",
+    "solution": "Solutia",
+    "useCase": "Studiu de caz",
+    "functionalities": "Functionalitati"
+  },
+  "hero": {
+    "badge": "AI Hotel Operating System",
+    "title": "Creierul digital al ",
+    "titleHighlight": "hotelului tau",
+    "subtitle": "Nu doar un PMS, ci un ecosistem complet care vinde, organizeaza si comunica pentru tine. Transforma-ti receptia intr-o masinarie automatizata de rezervari, disponibila 24/7 pe WhatsApp, Web si Telefon.",
+    "trustSetup": "Implementare 7-14 zile",
+    "trustNoTech": "Control pe reguli & aprobari",
+    "trustCentral": "Suport in romana",
+    "trustModern": "Fara cunostinte tehnice"
+  },
+  "problem": {
+    "label": "Problema",
+    "title": "Gestionarea manuala a rezervarilor costa timp si bani",
+    "subtitle": "Cand mesajele, apelurile si calendarul nu sunt unificate, apar erori, rezervari pierdute si stres operational.",
+    "items": {
+      "reservations": {
+        "title": "Comunicare fragmentata",
+        "desc": "Mesaje pe 3 canale + apeluri pierdute la receptie."
+      },
+      "overbooking": {
+        "title": "Rezervari suprapuse (Overbooking)",
+        "desc": "Calendar manual in agenda, fara sincronizare in timp real."
+      },
+      "manual": {
+        "title": "Erori umane frecvente",
+        "desc": "Confirmari intarziate, erori la avans/facturare."
+      },
+      "communication": {
+        "title": "Apeluri pierdute la receptie",
+        "desc": "Oaspetii suna si nu primesc raspuns, pierzi rezervari."
+      },
+      "visibility": {
+        "title": "Dependenta de platforme externe",
+        "desc": "OTA-urile iau comision, iar tu nu ai control direct."
+      },
+      "tools": {
+        "title": "Timp pierdut pe task-uri repetitive",
+        "desc": "Fiecare rezervare = 5-10 minute de munca manuala."
+      }
+    }
+  },
+  "solution": {
+    "label": "Solutia: OctoCore",
+    "title": "Sistemul central care conduce hotelul",
+    "subtitle": "OctoCore unifica managementul hotelier (PMS) cu Inteligenta Artificiala conversationala. Rezultatul? Oaspetii primesc raspunsuri instant, rezervarile se confirma singure, iar tu ai control total intr-un dashboard intuitiv.",
+    "items": {
+      "reservations": {
+        "title": "Un singur inbox pentru toate canalele",
+        "desc": "WhatsApp, site, email si telefon - centralizate. OctoCore raspunde instant si pastreaza contextul conversatiei."
+      },
+      "calendar": {
+        "title": "Rezervare - calendar - confirmare",
+        "desc": "La confirmare, OctoCore blocheaza disponibilitatea, trimite confirmarea si poate genera proforma/factura."
+      },
+      "guests": {
+        "title": "Reguli clare. Control total.",
+        "desc": "Tu setezi politicile (avans, anulari, ore, tarife), iar OctoCore le aplica consecvent."
+      },
+      "rooms": {
+        "title": "Control camere",
+        "desc": "Status, preturi si disponibilitate - mereu actualizate."
+      },
+      "inbox": {
+        "title": "Hub de comunicare",
+        "desc": "Un singur inbox pentru toate intrebarile oaspetilor."
+      },
+      "reports": {
+        "title": "Rapoarte si analize",
+        "desc": "Tendinte de ocupare, venituri si informatii despre rezervari."
+      }
+    },
+    "chatDemo": {
+      "title": "Receptie AI integrata in OctoCore",
+      "subtitle": "Disponibil 24/7 pe WhatsApp, site si telefon.",
+      "guestMsg": "Buna! Aveti o camera dubla pentru 12-14 ianuarie? Suntem 2 persoane.",
+      "aiReply": "Buna! Verific acum disponibilitatea. Pentru 12-14 ianuarie avem doua optiuni:\n- Dubla Standard - 380 lei/noapte\n- Dubla Deluxe - 450 lei/noapte\nDoriti sa rezerv? Pot trimite si link pentru avans (1 noapte).",
+      "lockCalendar": "Blocheaza calendarul",
+      "generateDocs": "Genereaza documente",
+      "sendConfirm": "Trimite confirmari",
+      "followRules": "Respecta regulile"
+    },
+    "benefits": {
+      "benefit1": "Raspuns 24/7 - mai putine rezervari pierdute",
+      "benefit2": "Calendar unificat - zero suprapuneri",
+      "benefit3": "Mesaje automate - mai putin stres la receptie",
+      "benefit4": "Facturare consistenta - mai putine erori"
+    }
+  },
+  "howItWorks": {
+    "label": "Cum functioneaza",
+    "title": "Cum functioneaza, end-to-end",
+    "subtitle": "O cerere simpla devine o rezervare finalizata - fara timp pierdut in mesaje si fara pasi manuali inutili.",
+    "steps": {
+      "setup": {
+        "title": "Oaspetele scrie sau suna",
+        "desc": "Oaspetele scrie 'Aveti camera dubla?' sau suna. AI-ul preia imediat si cere detalii."
+      },
+      "manage": {
+        "title": "AI raspunde instant",
+        "desc": "AI-ul raspunde instant, pune intrebarile corecte, si elimina ping-pong-ul din mesaje."
+      },
+      "operate": {
+        "title": "Verifica disponibilitatea",
+        "desc": "Se verifica disponibilitatea live in calendar, plus reguli: avans, politici, tarife."
+      },
+      "monitor": {
+        "title": "Creeaza rezervarea",
+        "desc": "Rezervarea se creeaza, calendarul se blocheaza, iar datele se salveaza in sistem."
+      }
+    }
+  },
+  "features": {
+    "label": "Functionalitati",
+    "title": "Tot ce ai nevoie. Nimic ce nu ai nevoie.",
+    "pageTitle": "Tot ce are nevoie hotelul tau",
+    "pageSubtitle": "Un set complet de instrumente pentru operatiuni hoteliere moderne.",
+    "items": {
+      "dashboard": {
+        "title": "Panou de control",
+        "desc": "KPI-uri, activitate si actiuni rapide."
+      },
+      "reservations": {
+        "title": "Rezervari",
+        "desc": "Ciclul complet de rezervare cu urmarirea statusului."
+      },
+      "calendar": {
+        "title": "Calendar",
+        "desc": "Planificarea vizuala a camerelor."
+      },
+      "rooms": {
+        "title": "Camere",
+        "desc": "Inventar, preturi si disponibilitate."
+      },
+      "guests": {
+        "title": "Oaspeti",
+        "desc": "CRM cu profiluri, istoric si preferinte."
+      },
+      "inbox": {
+        "title": "Hub de comunicare centralizat (Facebook, WhatsApp, Instagram, TikTok)",
+        "desc": "Centru de comunicare centralizat."
+      },
+      "reports": {
+        "title": "Rapoarte",
+        "desc": "Ocupare, venituri si grafice."
+      },
+      "settings": {
+        "title": "Setari. Profilul proprietatii si setarile Agentului AI",
+        "desc": "Profil proprietate si configurare echipa."
+      },
+      "subscription": {
+        "title": "Abonament",
+        "desc": "Gestionarea planului si facturarii."
+      }
+    },
+    "readyTitle": "Gata sa incepi?",
+    "readySubtitle": "Incearca OctoCore gratuit timp de 14 zile."
+  },
+  "caseStudy": {
+    "label": "STUDIU DE CAZ",
+    "title": "Vila Cochilia Costinești",
+    "subtitle": "Rezultate masurabile: De la haos la scalabilitate",
+    "hotelType": "Pensiune 15 camere – Litoral",
+    "timeframe": "TIMP: 30 ZILE",
+    "headline": "Eficienta maxima: Raspuns instant si zero rezervari pierdute",
+    "before": {
+      "label": "INAINTE",
+      "item1": "Calendar manual in agenda",
+      "item2": "Mesaje pe multiple canale + apeluri pierdute",
+      "item3": "Confirmari intarziate si erori",
+      "item4": ""
+    },
+    "after": {
+      "label": "DUPA",
+      "item1": "AI preia cererile 24/7",
+      "item2": "Calendar digital unificat (fara suprapuneri)",
+      "item3": "Confirmari automate si reguli clare",
+      "item4": ""
+    },
+    "impact": {
+      "label": "IMPACT",
+      "item1": "Timp de raspuns: 45 min → 3 secunde",
+      "item2": "Crestere rezervari directe: +22% (fara comision OTA)",
+      "item3": "Receptia eliberata de munca repetitiva",
+      "item4": ""
+    },
+    "demoCta": {
+      "title": "Vrei un studiu de caz pe unitatea ta?",
+      "desc": "In demo facem un mini-audit al canalelor si volumului de mesaje pentru a-ti propune un flux de automatizare personalizat."
+    },
+    "metrics": {
+      "adminTime": "Mai putin timp admin",
+      "guestResponse": "Raspuns mai rapid la oaspeti",
+      "conflicts": "Mai putine conflicte de rezervare",
+      "visibility": "Vizibilitate ocupare"
+    },
+    "quote": "OctoCore a inlocuit foile noastre de calcul, grupurile WhatsApp si trei instrumente diferite.",
+    "author": "- Maria Santos, Grand Azure Resort"
+  },
+  "pricing": {
+    "label": "Preturi",
+    "title": "Preturi",
+    "subtitle": "Incepe gratuit timp de 14 zile. Nu este necesar card de credit.",
+    "popular": "Cel mai popular",
+    "comparison": "Comparatie planuri",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "desc": "Perfect pentru pensiuni mici."
+      },
+      "pro": {
+        "name": "Pro",
+        "desc": "Pentru hoteluri in crestere."
+      },
+      "business": {
+        "name": "Business",
+        "desc": "Pentru proprietati consacrate."
+      }
+    },
+    "perMonth": "/luna"
+  },
+  "faq": {
+    "label": "Intrebari frecvente",
+    "title": "Intrebari frecvente",
+    "pageTitle": "Intrebari frecvente",
+    "pageSubtitle": "Tot ce trebuie sa stii despre OctoCore.",
+    "stillQuestions": "Mai ai intrebari?",
+    "items": {
+      "small": {
+        "q": "Este OctoCore potrivit pentru hoteluri mici?",
+        "a": "Absolut. OctoCore este proiectat special pentru afaceri de ospitalitate mici si mijlocii."
+      },
+      "centralized": {
+        "q": "Pot gestiona toate rezervarile intr-un singur loc?",
+        "a": "Da. OctoCore centralizeaza rezervarile de pe booking direct, OTA-uri, apeluri telefonice si e-mailuri."
+      },
+      "mobile": {
+        "q": "Functioneaza pe mobil?",
+        "a": "OctoCore este complet responsive."
+      },
+      "upgrade": {
+        "q": "Pot face upgrade sau downgrade mai tarziu?",
+        "a": "Desigur. Poti schimba planul oricand."
+      },
+      "setup": {
+        "q": "Este complicata configurarea?",
+        "a": "Deloc. Majoritatea sunt functionali in 30 de minute."
+      },
+      "tracking": {
+        "q": "Pot urmari oaspetii si starea camerelor?",
+        "a": "Da. Vizualizare in timp real si CRM complet."
+      },
+      "support": {
+        "q": "Ce tip de asistenta oferiti?",
+        "a": "Toate planurile includ asistenta prin e-mail."
+      },
+      "security": {
+        "q": "Sunt datele mele in siguranta?",
+        "a": "Securitatea este prioritatea noastra. Toate datele sunt criptate."
+      }
+    }
+  },
+  "cta": {
+    "title": "Gata sa simplifici operatiunile hotelului tau?",
+    "subtitle": "Alatura-te sutelor de hoteluri care folosesc deja OctoCore.",
+    "talkSales": "Vorbeste cu vanzarile"
+  },
+  "contact": {
+    "title": "Ia legatura",
+    "subtitle": "Ai o intrebare sau vrei sa programezi un demo?",
+    "formTitle": "Trimite-ne un mesaj",
+    "firstName": "Prenume",
+    "lastName": "Nume",
+    "email": "Email",
+    "hotelName": "Numele hotelului",
+    "message": "Mesaj",
+    "messagePlaceholder": "Spune-ne despre hotelul tau...",
+    "send": "Trimite mesaj",
+    "infoTitle": "Informatii de contact",
+    "phone": "Telefon",
+    "address": "Adresa",
+    "demoTitle": "Programeaza un demo",
+    "demoDesc": "Vezi OctoCore in actiune.",
+    "scheduleDemo": "Programeaza un demo"
+  },
+  "auth": {
+    "welcomeBack": "Bine ai revenit",
+    "signInSubtitle": "Autentifica-te in contul tau pentru a continua",
+    "signIn": "Autentificare",
+    "signingIn": "Se autentifica...",
+    "forgotPassword": "Ai uitat parola?",
+    "noAccount": "Nu ai cont?",
+    "startTrial": "Incepe perioada de proba gratuita",
+    "trialTitle": "Incepe perioada de proba gratuita",
+    "trialSubtitle": "14 zile gratuit. Nu este necesar card de credit.",
+    "createAccount": "Creeaza cont",
+    "creatingAccount": "Se creeaza contul...",
+    "hasAccount": "Ai deja cont?",
+    "trialFree": "Perioada de proba gratuita de 14 zile",
+    "noCreditCard": "Nu este necesar card de credit",
+    "cancelAnytime": "Anuleaza oricand",
+    "workEmail": "Email de lucru",
+    "password": "Parola",
+    "createPassword": "Creeaza o parola",
+    "backToHome": "Inapoi acasa",
+    "firstName": "Prenume",
+    "lastName": "Nume",
+    "hotelName": "Numele hotelului"
+  },
+  "footer": {
+    "tagline": "Platforma moderna de gestionare hoteliera construita pentru profesionistii din ospitalitate.",
+    "product": "Produs",
+    "company": "Companie",
+    "connect": "Conectare",
+    "privacy": "Politica de confidentialitate",
+    "terms": "Termeni si conditii",
+    "rights": "Toate drepturile rezervate."
+  },
+  "dashboard": {
+    "admin": {
+      "title": "Panou Admin",
+      "description": "Prezentare generala a sistemului",
+      "totalClients": "Total clienti",
+      "activeSubs": "Abonamente active",
+      "mrr": "VLR",
+      "churnRate": "Rata de pierdere",
+      "mrrChart": "Venituri lunare recurente",
+      "planDist": "Distributia planurilor",
+      "recentActivity": "Activitate recenta",
+      "clientOverview": "Prezentare clienti",
+      "suspended": "Clienti suspendati",
+      "activeTrials": "Perioade de proba active",
+      "uptime": "Timp de functionare (30 zile)"
+    },
+    "hotel": {
+      "title": "Panou de control",
+      "welcome": "Bine ai revenit, Maria. Iata prezentarea hotelului tau.",
+      "todayArrivals": "Sosiri azi",
+      "todayDepartures": "Plecari azi",
+      "currentGuests": "Oaspeti actuali",
+      "occupancyRate": "Rata de ocupare",
+      "pendingRes": "Rezervari in asteptare",
+      "unreadMsg": "Mesaje necitite",
+      "monthlyRev": "Venituri lunare",
+      "totalRooms": "Total camere",
+      "newRes": "Rezervare noua",
+      "viewCalendar": "Vezi calendarul",
+      "manageRooms": "Gestioneaza camerele",
+      "viewReports": "Vezi rapoartele",
+      "occupancyTrend": "Tendinta ocupare",
+      "recentActivity": "Activitate recenta",
+      "upcomingRes": "Rezervari viitoare",
+      "viewAll": "Vezi toate"
+    }
+  },
+  "common": {
+    "search": "Cauta",
+    "filter": "Filtreaza",
+    "export": "Exporta",
+    "save": "Salveaza modificarile",
+    "cancel": "Anuleaza",
+    "edit": "Editeaza",
+    "delete": "Sterge",
+    "view": "Vizualizeaza",
+    "add": "Adauga",
+    "create": "Creeaza",
+    "status": "Status",
+    "actions": "Actiuni",
+    "all": "Toate",
+    "name": "Nume",
+    "email": "Email",
+    "phone": "Telefon",
+    "notes": "Notite",
+    "signOut": "Deconectare",
+    "settings": "Setari",
+    "darkMode": "Mod intunecat",
+    "lightMode": "Mod luminos",
+    "language": "Limba"
+  },
+  "modules": {
+    "clients": "Clienti",
+    "subscriptions": "Abonamente si facturare",
+    "auditTrail": "Jurnal de audit",
+    "inbox": "Inbox",
+    "reservations": "Rezervari",
+    "calendar": "Calendar",
+    "rooms": "Camere",
+    "guests": "Oaspeti",
+    "reports": "Rapoarte",
+    "subscription": "Abonament"
+  },
+  "admin": {
+    "nav": {
+      "administration": "Administrare",
+      "dashboard": "Panou",
+      "clients": "Clienti",
+      "subscriptions": "Abonamente",
+      "auditTrail": "Jurnal audit",
+      "settings": "Setari",
+      "leads": "Lead-uri",
+      "microPages": "Micro-pagini"
+    },
+    "clients": {
+      "title": "Clienti",
+      "description": "Gestioneaza toti clientii hotelieri de pe platforma",
+      "addClient": "Adauga client",
+      "addNewClient": "Adauga client nou",
+      "editClient": "Editeaza client",
+      "hotelName": "Numele hotelului",
+      "ownerName": "Numele proprietarului",
+      "plan": "Plan",
+      "propertySize": "Dimensiune proprietate (camere)",
+      "createClient": "Creeaza client",
+      "saveChanges": "Salveaza modificarile",
+      "searchClients": "Cauta clienti...",
+      "allStatus": "Toate statusurile",
+      "allPlans": "Toate planurile",
+      "hotel": "Hotel",
+      "owner": "Proprietar",
+      "rooms": "Camere",
+      "created": "Creat",
+      "suspend": "Suspenda",
+      "activate": "Activeaza",
+      "upgradePlan": "Upgrade plan",
+      "noClients": "Niciun client inca. Adauga primul client mai sus.",
+      "noMatch": "Niciun client nu corespunde filtrelor.",
+      "active": "Activ",
+      "trialing": "Perioada de proba",
+      "pastDue": "Restant",
+      "suspended": "Suspendat",
+      "lastActive": "Ultima activitate"
+    },
+    "subscriptions": {
+      "title": "Abonamente si facturare",
+      "description": "Gestioneaza planurile, statusul facturarii si ciclul abonamentelor",
+      "activeSubs": "Abonamente active",
+      "totalClients": "total clienti",
+      "fromActive": "Din {{count}} activi",
+      "trialsActive": "Perioade de proba active",
+      "convertToPaid": "Converteste la platit",
+      "noneCurrently": "Niciuna momentan",
+      "pastDue": "Restante",
+      "requireAction": "{{count}} necesita actiune",
+      "allGood": "Totul bine",
+      "activePlans": "Planuri active",
+      "subscribers": "abonat",
+      "subscribersPlural": "abonati",
+      "allSubscriptions": "Toate abonamentele",
+      "client": "Client",
+      "owner": "Proprietar",
+      "plan": "Plan",
+      "amount": "Suma",
+      "since": "Din",
+      "noSubs": "Niciun abonament inca.",
+      "noMatch": "Niciun abonament nu corespunde filtrelor."
+    },
+    "audit": {
+      "title": "Jurnal de audit",
+      "description": "Loguri de sistem, evenimente si trasabilitate",
+      "searchLogs": "Cauta loguri...",
+      "allTypes": "Toate tipurile",
+      "adminActions": "Actiuni admin",
+      "subscriptions": "Abonamente",
+      "authEvents": "Evenimente autentificare",
+      "errors": "Erori",
+      "conversions": "Conversii",
+      "all": "Toate",
+      "timestamp": "Data/Ora",
+      "type": "Tip",
+      "actor": "Actor",
+      "action": "Actiune",
+      "target": "Tinta",
+      "metadata": "Metadate",
+      "noLogs": "Niciun log de audit inca. Actiunile vor fi inregistrate automat.",
+      "noMatch": "Niciun log nu corespunde filtrelor."
+    },
+    "settings": {
+      "title": "Setari",
+      "description": "Configurare la nivel de platforma",
+      "general": "General",
+      "branding": "Branding",
+      "billingConfig": "Configurare facturare",
+      "notifications": "Notificari",
+      "generalConfig": "Configurare generala",
+      "platformName": "Numele platformei",
+      "supportEmail": "Email suport",
+      "defaultLanguage": "Limba implicita",
+      "maintenanceMode": "Mod mentenanta",
+      "maintenanceDesc": "Dezactiveaza accesul public temporar",
+      "platformBranding": "Branding platforma",
+      "logoUrl": "URL Logo",
+      "faviconUrl": "URL Favicon",
+      "primaryColor": "Culoare principala",
+      "accentColor": "Culoare accent",
+      "billingConfiguration": "Configurare facturare",
+      "currency": "Moneda",
+      "trialDuration": "Durata perioadei de proba (zile)",
+      "autoSuspend": "Suspendare automata la plata esuata",
+      "autoSuspendDesc": "Dupa 3 incercari esuate",
+      "paymentReminders": "Trimite remindere de plata",
+      "paymentRemindersDesc": "Cu 3 zile inainte de reinoire",
+      "notificationSettings": "Setari notificari",
+      "newSignup": "Inregistrare client nou",
+      "subUpgrade": "Upgrade abonament",
+      "paymentFailed": "Plata esuata",
+      "trialExpiring": "Perioada de proba expira",
+      "clientSuspended": "Client suspendat",
+      "saveChanges": "Salveaza modificarile"
+    }
+  },
+  "hotelNav": {
+    "management": "Administrare Hotel",
+    "dashboard": "Panou de control",
+    "inbox": "Mesaje",
+    "reservations": "Rezervari",
+    "calendar": "Calendar",
+    "rooms": "Camere",
+    "guests": "Oaspeti",
+    "reports": "Rapoarte",
+    "settings": "Setari",
+    "subscription": "Abonament",
+    "microPage": "Micro-Pagina",
+    "marketing": "Marketing",
+    "searchPlaceholder": "Cauta rezervari, oaspeti, camere...",
+    "hotelSettings": "Setari Hotel",
+    "signOut": "Deconectare"
+  },
+  "microPage": {
+    "title": "Micro-Pagina",
+    "description": "Gestioneaza mini-site-ul tau public si receptionerul AI.",
+    "getStarted": "Incepe",
+    "getStartedDesc": "Creeaza pagina ta publica pentru a-ti promova afacerea, a genera cereri de rezervare si a lasa un receptioner AI sa raspunda vizitatorilor 24/7.",
+    "createPage": "Creeaza Micro-Pagina",
+    "creating": "Se creeaza...",
+    "tabs": {
+      "overview": "Prezentare",
+      "builder": "Constructor",
+      "ai": "Cunostinte AI",
+      "reservation": "Rezervari",
+      "preview": "Previzualizare",
+      "publish": "Publicare"
+    },
+    "overview": {
+      "status": "Status",
+      "publicUrl": "URL Public",
+      "lastUpdated": "Ultima actualizare",
+      "published": "Publicat",
+      "notYet": "Inca nu",
+      "quickActions": "Actiuni rapide",
+      "copyLink": "Copiaza link",
+      "linkCopied": "Link copiat!",
+      "preview": "Previzualizare",
+      "views": "Vizualizari",
+      "leads": "Lead-uri",
+      "analyticsSoon": "Analize in curand"
+    },
+    "builder": {
+      "description": "Activeaza, reordoneaza si editeaza sectiunile paginii.",
+      "save": "Salveaza",
+      "saving": "Se salveaza...",
+      "collapse": "Restrange",
+      "edit": "Editeaza",
+      "heroTitle": "Titlu",
+      "heroSubtitle": "Subtitlu",
+      "ctaText": "Text CTA",
+      "imageUrl": "URL Imagine",
+      "aboutLabel": "Despre afacerea ta",
+      "roomsLabel": "Camere / Oferte (una pe linie: Nume | Descriere | Pret)",
+      "amenitiesLabel": "Facilitati (separate prin virgula)",
+      "galleryLabel": "URL-uri imagini galerie (una pe linie)",
+      "policiesLabel": "Politici",
+      "faqLabel": "Intrebari frecvente (I | R, una pe linie)",
+      "emailLabel": "Email",
+      "phoneLabel": "Telefon",
+      "addressLabel": "Adresa",
+      "aiChatNote": "Widget-ul AI Chat este inclus automat pe pagina ta. Configureaza-l din tab-ul Cunostinte AI.",
+      "noEditableFields": "Nu exista campuri editabile pentru aceasta sectiune."
+    },
+    "ai": {
+      "description": "Defineste ce stie receptionerul tau AI.",
+      "syncFromPage": "Sincronizeaza din pagina",
+      "synced": "Continutul paginii sincronizat cu cunostintele AI!",
+      "structuredInfo": "Informatii structurate",
+      "businessDescription": "Descrierea afacerii",
+      "location": "Locatie",
+      "amenities": "Facilitati (separate prin virgula)",
+      "roomTypes": "Tipuri de camere (separate prin virgula)",
+      "pricingInfo": "Informatii despre preturi",
+      "checkInTime": "Ora check-in",
+      "checkOutTime": "Ora check-out",
+      "policies": "Politici",
+      "contactInfo": "Informatii de contact",
+      "freeTextTitle": "Cunostinte text liber",
+      "freeTextPlaceholder": "Descrie-ti afacerea in cuvintele tale. AI-ul va folosi aceste informatii pentru a raspunde intrebarilor...",
+      "aiBehavior": "Comportament AI",
+      "tone": "Ton",
+      "toneFriendly": "Prietenos",
+      "toneProfessional": "Profesional",
+      "responseStyle": "Stil de raspuns",
+      "styleShort": "Scurt si concis",
+      "styleDetailed": "Detaliat",
+      "salesIntent": "Intentie de vanzare",
+      "salesLow": "Scazuta",
+      "salesMedium": "Medie",
+      "salesHigh": "Ridicata"
+    },
+    "reservation": {
+      "description": "Configureaza cum AI-ul si formularul colecteaza cererile de rezervare.",
+      "fieldsTitle": "Campuri de colectat",
+      "required": "Obligatoriu",
+      "confirmationTitle": "Mesaj de confirmare",
+      "whatsappTitle": "Numar WhatsApp",
+      "whatsappDesc": "Include codul tarii (ex. +40712345678). Un buton WhatsApp va aparea pe pagina ta.",
+      "fieldName": "Numele oaspetelui",
+      "fieldEmail": "Email",
+      "fieldPhone": "Telefon",
+      "fieldDates": "Date check-in / check-out",
+      "fieldGuests": "Numar de oaspeti",
+      "fieldNotes": "Note / Cereri speciale"
+    },
+    "preview": {
+      "desktop": "Desktop",
+      "mobile": "Mobil"
+    },
+    "publish": {
+      "customUrl": "URL personalizat",
+      "save": "Salveaza",
+      "pathReserved": "Aceasta cale este rezervata",
+      "pathTaken": "Aceasta cale este deja ocupata",
+      "pathInvalid": "Doar litere mici, cifre si cratime sunt permise",
+      "pathMinLength": "Minim 2 caractere",
+      "pathPreview": "Previzualizare",
+      "publishedStatus": "Publicat",
+      "draftStatus": "Ciorna",
+      "lastPublished": "Ultima publicare",
+      "unpublish": "Depublica",
+      "publishPage": "Publica pagina",
+      "publishing": "Se publica...",
+      "copied": "Copiat!"
+    }
+  },
+  "marketing": {
+    "title": "Campanii de Marketing",
+    "description": "Trimite campanii sezoniere catre oaspetii anteriori.",
+    "newCampaign": "Campanie noua",
+    "created": "Campanie creata",
+    "updated": "Campanie actualizata",
+    "deleted": "Campanie stearsa",
+    "deleteConfirm": "Sigur vrei sa stergi aceasta campanie?",
+    "sendConfirm": "Trimitem campania catre oaspetii selectati?",
+    "sentTo": "Campanie trimisa catre {{count}} destinatari",
+    "sendNow": "Trimite acum",
+    "sendingNow": "Se trimite...",
+    "alreadySent": "Trimis",
+    "aiGenerated": "Text generat",
+    "tabs": { "campaigns": "Campanii", "analytics": "Analiza" },
+    "kpi": { "sent": "Total trimise", "openRate": "Rata deschidere", "clickRate": "Rata click", "revenue": "Venituri", "sentShort": "Trimis", "opens": "Deschideri", "clicks": "Clickuri", "bookings": "Rezervari" },
+    "season": { "summer": "Vara", "winter": "Iarna", "easter": "Paste", "christmas": "Craciun", "new_year": "Anul Nou", "custom": "Personalizat" },
+    "audience": { "all": "Toti oaspetii", "last_season": "Ultimul sezon", "vip": "Oaspeti VIP", "inactive": "Oaspeti inactivi" },
+    "channel": { "email": "Email", "sms": "SMS", "whatsapp": "WhatsApp", "push": "Notificare push" },
+    "status": { "draft": "Schita", "scheduled": "Programata", "sending": "Se trimite", "sent": "Trimisa", "cancelled": "Anulata" },
+    "empty": { "title": "Nicio campanie inca", "description": "Creeaza prima campanie sezoniera pentru a aduce oaspetii inapoi." },
+    "analytics": { "byCampaign": "Performanta pe campanie", "empty": "Creeaza si trimite campanii pentru a vedea date." },
+    "editor": {
+      "newTitle": "Campanie noua", "editTitle": "Editeaza campania",
+      "subtitle": "Configureaza mesajul, audienta si programarea.",
+      "name": "Nume campanie", "namePh": "Ex: Deschidere sezon estival 2026",
+      "season": "Sezon", "audience": "Audienta", "channel": "Canal", "language": "Limba",
+      "scheduledAt": "Programat la (optional)",
+      "subject": "Subiect", "subjectPh": "Te asteptam in noul sezon",
+      "body": "Continut", "bodyPh": "Buna {{guest_name}}, ne face placere sa...",
+      "placeholdersHint": "Placeholdere disponibile:",
+      "ctaLabel": "Text buton", "ctaUrl": "Link buton", "imageUrl": "URL imagine",
+      "aiTitle": "Genereaza cu AI", "aiHint": "Creeaza text pe baza sezonului si audientei.",
+      "aiBtn": "Genereaza", "aiLoading": "Se genereaza..."
+    }
+  }
+}

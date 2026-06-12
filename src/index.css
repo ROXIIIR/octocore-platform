@@ -1,0 +1,193 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 230 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 230 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 25% 12%;
+
+    --primary: 265 70% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 230 15% 96%;
+    --secondary-foreground: 230 25% 12%;
+
+    --muted: 230 15% 96%;
+    --muted-foreground: 230 10% 46%;
+
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 230 15% 92%;
+    --input: 230 15% 92%;
+    --ring: 265 70% 50%;
+
+    --radius: 0.625rem;
+
+    --sidebar-background: 230 25% 8%;
+    --sidebar-foreground: 230 15% 85%;
+    --sidebar-primary: 25 95% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 230 20% 14%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 230 20% 16%;
+    --sidebar-ring: 265 70% 50%;
+
+    --hotel-orange: 25 95% 53%;
+    --hotel-purple: 265 70% 50%;
+    --hotel-purple-light: 265 70% 96%;
+    --hotel-orange-light: 25 95% 96%;
+    --hotel-success: 152 60% 42%;
+    --hotel-warning: 38 92% 50%;
+    --hotel-info: 210 100% 50%;
+
+    --landing-bg: 220 20% 7%;
+    --landing-card: 220 20% 11%;
+    --landing-card-border: 220 15% 18%;
+    --landing-muted: 220 10% 55%;
+  }
+
+  .dark {
+    --background: 230 25% 6%;
+    --foreground: 0 0% 95%;
+
+    --card: 230 25% 9%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 230 25% 9%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 265 70% 55%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 230 20% 14%;
+    --secondary-foreground: 0 0% 95%;
+
+    --muted: 230 20% 14%;
+    --muted-foreground: 230 10% 60%;
+
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 95%;
+
+    --border: 230 20% 16%;
+    --input: 230 20% 16%;
+    --ring: 265 70% 55%;
+
+    --sidebar-background: 230 25% 5%;
+    --sidebar-foreground: 230 15% 80%;
+    --sidebar-primary: 25 95% 53%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 230 20% 10%;
+    --sidebar-accent-foreground: 0 0% 95%;
+    --sidebar-border: 230 20% 12%;
+    --sidebar-ring: 265 70% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-purple {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--hotel-purple)), hsl(265 70% 65%));
+  }
+  .text-gradient-orange {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--hotel-orange)) 0%, hsl(25 95% 63%) 40%, hsl(var(--hotel-purple)) 100%);
+  }
+  .bg-gradient-hero {
+    background: linear-gradient(135deg, hsl(265 70% 98%) 0%, hsl(25 95% 98%) 50%, hsl(0 0% 100%) 100%);
+  }
+  .bg-gradient-cta {
+    background: linear-gradient(135deg, hsl(var(--hotel-purple)) 0%, hsl(265 70% 60%) 100%);
+  }
+  .bg-gradient-orange {
+    background: linear-gradient(135deg, hsl(var(--hotel-orange)) 0%, hsl(25 95% 60%) 45%, hsl(var(--hotel-purple)) 100%);
+  }
+  .shadow-premium {
+    box-shadow: 0 1px 3px hsl(230 25% 12% / 0.04), 0 6px 24px hsl(230 25% 12% / 0.06);
+  }
+  .shadow-premium-lg {
+    box-shadow: 0 4px 12px hsl(230 25% 12% / 0.05), 0 16px 48px hsl(230 25% 12% / 0.08);
+  }
+
+  /* Dark landing page utilities */
+  .landing-bg {
+    background-color: hsl(var(--landing-bg));
+  }
+  .landing-card {
+    background-color: hsl(var(--landing-card));
+    border-color: hsl(var(--landing-card-border));
+  }
+  .landing-card-hover:hover {
+    border-color: hsl(var(--hotel-orange) / 0.3);
+  }
+  .landing-section-alt {
+    background-color: hsl(220 20% 5%);
+  }
+  .landing-glow-orange {
+    box-shadow: 0 0 60px hsl(var(--hotel-orange) / 0.15);
+  }
+  .landing-glow-purple {
+    box-shadow: 0 0 60px hsl(var(--hotel-purple) / 0.1);
+  }
+  .landing-border-gradient {
+    border-image: linear-gradient(135deg, hsl(var(--hotel-orange)), hsl(var(--hotel-purple))) 1;
+  }
+
+  /* Glass shimmer hover effect */
+  .glass-shimmer {
+    position: relative;
+    overflow: hidden;
+  }
+  .glass-shimmer::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 60%;
+    height: 100%;
+    background: linear-gradient(
+      105deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.03) 35%,
+      rgba(255, 255, 255, 0.08) 50%,
+      rgba(255, 255, 255, 0.03) 65%,
+      transparent 80%
+    );
+    transition: none;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .glass-shimmer:hover::before {
+    left: 120%;
+    transition: left 0.7s ease-in-out;
+  }
+}

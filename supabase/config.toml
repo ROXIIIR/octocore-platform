@@ -1,0 +1,10 @@
+project_id = "ijsunulvwuikoywjjtve"
+
+[functions.marketing-track]
+verify_jwt = false
+
+[functions.inbox-twilio-webhook]
+verify_jwt = false
+
+[functions.trial-notifications]
+verify_jwt = false

@@ -1,0 +1,655 @@
+{
+  "nav": {
+    "features": "الميزات",
+    "pricing": "الأسعار",
+    "faq": "الأسئلة",
+    "contact": "اتصل بنا",
+    "login": "تسجيل الدخول",
+    "startTrial": "ابدأ مجاناً",
+    "bookDemo": "احجز عرضاً",
+    "howItWorks": "كيف يعمل",
+    "problem": "المشكلة",
+    "solution": "الحل",
+    "useCase": "حالة استخدام",
+    "functionalities": "الميزات"
+  },
+  "hero": {
+    "badge": "AI Hotel Operating System",
+    "title": "العقل الرقمي ",
+    "titleHighlight": "لفندقك",
+    "subtitle": "ليس مجرد PMS، بل منظومة متكاملة تبيع وتنظّم وتتواصل نيابةً عنك. حوّل استقبالك إلى آلة حجوزات مؤتمتة، متاحة 24/7 على WhatsApp والويب والهاتف.",
+    "trustSetup": "إعداد في 7–14 يوم",
+    "trustNoTech": "تحكم بالقواعد والموافقات",
+    "trustCentral": "دعم مخصص",
+    "trustModern": "لا حاجة لمهارات تقنية"
+  },
+  "problem": {
+    "label": "المشكلة",
+    "title": "إدارة الحجوزات يدوياً تكلف وقتاً ومالاً",
+    "subtitle": "عندما لا تكون الرسائل والمكالمات والتقويم موحدة، تظهر الأخطاء والحجوزات المفقودة والضغط التشغيلي.",
+    "items": {
+      "reservations": {
+        "title": "تواصل مجزأ",
+        "desc": "رسائل على 3 قنوات + مكالمات فائتة في الاستقبال."
+      },
+      "overbooking": {
+        "title": "حجوزات متداخلة",
+        "desc": "تقويم يدوي في دفتر، بدون مزامنة فورية."
+      },
+      "manual": {
+        "title": "أخطاء بشرية متكررة",
+        "desc": "تأخر التأكيدات، أخطاء في العربون/الفواتير."
+      },
+      "communication": {
+        "title": "مكالمات فائتة في الاستقبال",
+        "desc": "الضيوف يتصلون ولا يحصلون على رد — تفقد حجوزات."
+      },
+      "visibility": {
+        "title": "الاعتماد على منصات خارجية",
+        "desc": "وكالات السفر تأخذ عمولة وأنت بلا تحكم مباشر."
+      },
+      "tools": {
+        "title": "وقت ضائع على مهام متكررة",
+        "desc": "كل حجز = 5-10 دقائق عمل يدوي."
+      }
+    }
+  },
+  "solution": {
+    "label": "الحل: OctoCore",
+    "title": "النظام المركزي الذي يدير فندقك",
+    "subtitle": "يوحّد OctoCore إدارة الفندق (PMS) مع الذكاء الاصطناعي التحادثي. النتيجة؟ يحصل النزلاء على ردود فورية، تتأكد الحجوزات تلقائيًا، وتتحكم أنت بالكامل من لوحة تحكم بديهية.",
+    "items": {
+      "reservations": {
+        "title": "صندوق وارد واحد لكل القنوات",
+        "desc": "واتساب، الموقع، البريد والهاتف — مركزياً."
+      },
+      "calendar": {
+        "title": "حجز → تقويم → تأكيد",
+        "desc": "عند التأكيد، يحجز OctoCore التوفر ويرسل التأكيد."
+      },
+      "guests": {
+        "title": "قواعد واضحة. تحكم كامل.",
+        "desc": "أنت تحدد السياسات وOctoCore يطبقها باستمرار."
+      },
+      "rooms": {
+        "title": "التحكم بالغرف",
+        "desc": "الحالة والأسعار والتوفر محدثة."
+      },
+      "inbox": {
+        "title": "مركز التواصل",
+        "desc": "صندوق وارد واحد لكل الاستفسارات."
+      },
+      "reports": {
+        "title": "التقارير والتحليلات",
+        "desc": "اتجاهات الإشغال والإيرادات."
+      }
+    },
+    "chatDemo": {
+      "title": "استقبال ذكي مدمج في OctoCore",
+      "subtitle": "متاح 24/7 على واتساب والموقع والهاتف.",
+      "guestMsg": "مرحباً! هل لديكم غرفة مزدوجة في 12–14 يناير؟ نحن شخصان.",
+      "aiReply": "مرحباً! أتحقق من التوفر. في 12–14 يناير لدينا:\n• مزدوجة عادية — 85€/ليلة\n• مزدوجة ديلوكس — 105€/ليلة\nهل تود الحجز؟ يمكنني إرسال رابط العربون.",
+      "lockCalendar": "يحجز التقويم",
+      "generateDocs": "ينشئ المستندات",
+      "sendConfirm": "يرسل التأكيدات",
+      "followRules": "يتبع قواعدك"
+    },
+    "benefits": {
+      "benefit1": "رد 24/7 → حجوزات أقل ضائعة",
+      "benefit2": "تقويم موحد → صفر تداخل",
+      "benefit3": "رسائل تلقائية → ضغط أقل",
+      "benefit4": "فوترة متسقة → أخطاء أقل"
+    }
+  },
+  "howItWorks": {
+    "label": "كيف يعمل",
+    "title": "كيف يعمل من البداية للنهاية",
+    "subtitle": "طلب بسيط يصبح حجزاً مكتملاً — بدون وقت ضائع.",
+    "steps": {
+      "setup": {
+        "title": "الضيف يكتب أو يتصل",
+        "desc": "الضيف يسأل أو يتصل. الذكاء الاصطناعي يتولى فوراً."
+      },
+      "manage": {
+        "title": "الذكاء الاصطناعي يرد فوراً",
+        "desc": "يرد فوراً ويسأل الأسئلة الصحيحة."
+      },
+      "operate": {
+        "title": "يتحقق من التوفر",
+        "desc": "يتحقق من التوفر مباشرة، بالإضافة للقواعد."
+      },
+      "monitor": {
+        "title": "ينشئ الحجز",
+        "desc": "ينشئ الحجز، يحجز التقويم، ويحفظ البيانات."
+      }
+    }
+  },
+  "features": {
+    "label": "الميزات",
+    "title": "كل ما تحتاجه. لا شيء لا تحتاجه.",
+    "pageTitle": "كل ما يحتاجه فندقك",
+    "pageSubtitle": "مجموعة أدوات كاملة.",
+    "items": {
+      "dashboard": {
+        "title": "لوحة التحكم",
+        "desc": "مؤشرات الأداء والإجراءات السريعة."
+      },
+      "reservations": {
+        "title": "الحجوزات",
+        "desc": "دورة حجز كاملة."
+      },
+      "calendar": {
+        "title": "التقويم",
+        "desc": "تخطيط بصري للغرف."
+      },
+      "rooms": {
+        "title": "الغرف",
+        "desc": "المخزون والأسعار والتوفر."
+      },
+      "guests": {
+        "title": "الضيوف",
+        "desc": "إدارة علاقات مع ملفات."
+      },
+      "inbox": {
+        "title": "مركز تواصل موحّد (Facebook, WhatsApp, Instagram, TikTok)",
+        "desc": "مركز تواصل مركزي."
+      },
+      "reports": {
+        "title": "التقارير",
+        "desc": "الإشغال والإيرادات."
+      },
+      "settings": {
+        "title": "الإعدادات. الملف التعريفي للعقار وإعدادات وكيل الذكاء الاصطناعي",
+        "desc": "ملف الممتلكات والفريق."
+      },
+      "subscription": {
+        "title": "الاشتراك",
+        "desc": "إدارة الخطة والفوترة."
+      }
+    },
+    "readyTitle": "مستعد للبدء؟",
+    "readySubtitle": "جرب OctoCore مجاناً 14 يوماً."
+  },
+  "caseStudy": {
+    "label": "دراسة حالة",
+    "title": "Vila Cochilia Costinești",
+    "subtitle": "نتائج قابلة للقياس: من الفوضى إلى قابلية التوسع",
+    "hotelType": "نزل 15 غرفة – ساحلي",
+    "timeframe": "الوقت: 30 يوم",
+    "headline": "كفاءة قصوى: استجابة فورية وصفر حجوزات مفقودة",
+    "before": {
+      "label": "قبل",
+      "item1": "تقويم يدوي في دفتر",
+      "item2": "رسائل عبر قنوات متعددة + مكالمات فائتة",
+      "item3": "تأكيدات متأخرة وأخطاء",
+      "item4": ""
+    },
+    "after": {
+      "label": "بعد",
+      "item1": "الذكاء الاصطناعي يتعامل 24/7",
+      "item2": "تقويم رقمي موحد (بدون تداخل)",
+      "item3": "تأكيدات تلقائية وقواعد واضحة",
+      "item4": ""
+    },
+    "impact": {
+      "label": "التأثير",
+      "item1": "وقت الاستجابة: 45 دقيقة → 3 ثوانٍ",
+      "item2": "زيادة الحجوزات المباشرة: +22% (بدون عمولة OTA)",
+      "item3": "الاستقبال محرر من المهام المتكررة",
+      "item4": ""
+    },
+    "demoCta": {
+      "title": "تريد دراسة حالة لممتلكاتك؟",
+      "desc": "في العرض نجري تدقيقاً مصغراً للقنوات وحجم الرسائل لاقتراح سير عمل أتمتة مخصص."
+    },
+    "metrics": {
+      "adminTime": "وقت إداري أقل",
+      "guestResponse": "استجابة أسرع",
+      "conflicts": "تعارضات أقل",
+      "visibility": "رؤية الإشغال"
+    },
+    "quote": "OctoCore استبدل جداولنا وثلاث أدوات مختلفة.",
+    "author": "— Maria Santos, Grand Azure Resort"
+  },
+  "pricing": {
+    "label": "الأسعار",
+    "title": "الأسعار",
+    "subtitle": "14 يوماً مجاناً. بدون بطاقة ائتمان.",
+    "popular": "الأكثر شعبية",
+    "comparison": "مقارنة الخطط",
+    "plans": {
+      "starter": {
+        "name": "المبتدئ",
+        "desc": "لدور الضيافة الصغيرة."
+      },
+      "pro": {
+        "name": "احترافي",
+        "desc": "للفنادق النامية."
+      },
+      "business": {
+        "name": "أعمال",
+        "desc": "للممتلكات الكبيرة."
+      }
+    },
+    "perMonth": "/شهر"
+  },
+  "faq": {
+    "label": "الأسئلة الشائعة",
+    "title": "أسئلة شائعة",
+    "pageTitle": "الأسئلة المتكررة",
+    "pageSubtitle": "كل شيء عن OctoCore.",
+    "stillQuestions": "أسئلة أخرى؟",
+    "items": {
+      "small": {
+        "q": "مناسب للفنادق الصغيرة؟",
+        "a": "بالتأكيد. للأعمال الصغيرة والمتوسطة."
+      },
+      "centralized": {
+        "q": "كل الحجوزات في مكان واحد؟",
+        "a": "نعم. من كل المصادر."
+      },
+      "mobile": {
+        "q": "يعمل على الجوال؟",
+        "a": "متجاوب بالكامل."
+      },
+      "upgrade": {
+        "q": "يمكن تغيير الخطة؟",
+        "a": "في أي وقت."
+      },
+      "setup": {
+        "q": "الإعداد معقد؟",
+        "a": "معظمهم جاهزون في 30 دقيقة."
+      },
+      "tracking": {
+        "q": "تتبع الضيوف؟",
+        "a": "عرض فوري وCRM كامل."
+      },
+      "support": {
+        "q": "ما الدعم المتاح؟",
+        "a": "دعم بريد إلكتروني في كل الخطط."
+      },
+      "security": {
+        "q": "بياناتي آمنة؟",
+        "a": "كل البيانات مشفرة."
+      }
+    }
+  },
+  "cta": {
+    "title": "مستعد لتبسيط عمليات فندقك؟",
+    "subtitle": "انضم لمئات الفنادق.",
+    "talkSales": "تحدث مع المبيعات"
+  },
+  "contact": {
+    "title": "تواصل معنا",
+    "subtitle": "سؤال أو عرض توضيحي؟",
+    "formTitle": "أرسل رسالة",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "email": "البريد",
+    "hotelName": "اسم الفندق",
+    "message": "الرسالة",
+    "messagePlaceholder": "أخبرنا عن فندقك...",
+    "send": "إرسال",
+    "infoTitle": "معلومات الاتصال",
+    "phone": "الهاتف",
+    "address": "العنوان",
+    "demoTitle": "احجز عرضاً",
+    "demoDesc": "شاهد OctoCore في 30 دقيقة.",
+    "scheduleDemo": "جدولة عرض"
+  },
+  "auth": {
+    "welcomeBack": "مرحباً بعودتك",
+    "signInSubtitle": "سجل الدخول للمتابعة",
+    "signIn": "تسجيل الدخول",
+    "signingIn": "جاري الدخول...",
+    "forgotPassword": "نسيت كلمة المرور؟",
+    "noAccount": "ليس لديك حساب؟",
+    "startTrial": "ابدأ مجاناً",
+    "trialTitle": "ابدأ تجربتك المجانية",
+    "trialSubtitle": "14 يوماً مجاناً.",
+    "createAccount": "إنشاء حساب",
+    "creatingAccount": "جاري الإنشاء...",
+    "hasAccount": "لديك حساب؟",
+    "trialFree": "تجربة 14 يوماً",
+    "noCreditCard": "بدون بطاقة",
+    "cancelAnytime": "إلغاء أي وقت",
+    "workEmail": "بريد العمل",
+    "password": "كلمة المرور",
+    "createPassword": "إنشاء كلمة مرور",
+    "backToHome": "العودة للرئيسية",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "hotelName": "اسم الفندق"
+  },
+  "footer": {
+    "tagline": "منصة إدارة الفنادق الحديثة.",
+    "product": "المنتج",
+    "company": "الشركة",
+    "connect": "تواصل",
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "rights": "جميع الحقوق محفوظة."
+  },
+  "dashboard": {
+    "admin": {
+      "title": "لوحة الإدارة",
+      "description": "نظرة عامة",
+      "totalClients": "إجمالي العملاء",
+      "activeSubs": "الاشتراكات النشطة",
+      "mrr": "الإيراد الشهري",
+      "churnRate": "معدل التسرب",
+      "mrrChart": "الإيراد الشهري المتكرر",
+      "planDist": "توزيع الخطط",
+      "recentActivity": "النشاط الأخير",
+      "clientOverview": "نظرة عامة",
+      "suspended": "معلقون",
+      "activeTrials": "تجارب نشطة",
+      "uptime": "وقت التشغيل"
+    },
+    "hotel": {
+      "title": "لوحة التحكم",
+      "welcome": "مرحباً، ماريا.",
+      "todayArrivals": "وصول اليوم",
+      "todayDepartures": "مغادرة اليوم",
+      "currentGuests": "الضيوف الحاليون",
+      "occupancyRate": "الإشغال",
+      "pendingRes": "حجوزات معلقة",
+      "unreadMsg": "غير مقروءة",
+      "monthlyRev": "الإيراد الشهري",
+      "totalRooms": "إجمالي الغرف",
+      "newRes": "حجز جديد",
+      "viewCalendar": "التقويم",
+      "manageRooms": "الغرف",
+      "viewReports": "التقارير",
+      "occupancyTrend": "اتجاه الإشغال",
+      "recentActivity": "النشاط",
+      "upcomingRes": "القادمة",
+      "viewAll": "الكل"
+    }
+  },
+  "common": {
+    "search": "بحث",
+    "filter": "تصفية",
+    "export": "تصدير",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "view": "عرض",
+    "add": "إضافة",
+    "create": "إنشاء",
+    "status": "الحالة",
+    "actions": "الإجراءات",
+    "all": "الكل",
+    "name": "الاسم",
+    "email": "البريد",
+    "phone": "الهاتف",
+    "notes": "ملاحظات",
+    "signOut": "خروج",
+    "settings": "الإعدادات",
+    "darkMode": "وضع داكن",
+    "lightMode": "وضع فاتح",
+    "language": "اللغة"
+  },
+  "modules": {
+    "clients": "العملاء",
+    "subscriptions": "الاشتراكات",
+    "auditTrail": "سجل المراجعة",
+    "inbox": "البريد",
+    "reservations": "الحجوزات",
+    "calendar": "التقويم",
+    "rooms": "الغرف",
+    "guests": "الضيوف",
+    "reports": "التقارير",
+    "subscription": "الاشتراك"
+  },
+  "admin": {
+    "nav": {
+      "administration": "الإدارة",
+      "dashboard": "لوحة التحكم",
+      "clients": "العملاء",
+      "subscriptions": "الاشتراكات",
+      "auditTrail": "سجل المراجعة",
+      "settings": "الإعدادات",
+      "leads": "العملاء المحتملون",
+      "microPages": "الصفحات المصغرة"
+    },
+    "clients": {
+      "title": "العملاء",
+      "description": "إدارة جميع عملاء الفنادق",
+      "addClient": "إضافة عميل",
+      "addNewClient": "إضافة عميل جديد",
+      "editClient": "تعديل العميل",
+      "hotelName": "اسم الفندق",
+      "ownerName": "اسم المالك",
+      "plan": "الخطة",
+      "propertySize": "الحجم (غرف)",
+      "createClient": "إنشاء عميل",
+      "saveChanges": "حفظ التغييرات",
+      "searchClients": "بحث العملاء...",
+      "allStatus": "جميع الحالات",
+      "allPlans": "جميع الخطط",
+      "hotel": "فندق",
+      "owner": "المالك",
+      "rooms": "الغرف",
+      "created": "تاريخ الإنشاء",
+      "suspend": "تعليق",
+      "activate": "تفعيل",
+      "upgradePlan": "ترقية الخطة",
+      "noClients": "لا يوجد عملاء بعد. أضف أول عميل.",
+      "noMatch": "لا يوجد عملاء مطابقون للفلاتر.",
+      "active": "نشط",
+      "trialing": "تجريبي",
+      "pastDue": "متأخر",
+      "suspended": "معلق",
+      "lastActive": "آخر نشاط"
+    },
+    "subscriptions": {
+      "title": "الاشتراكات والفواتير",
+      "description": "إدارة الخطط ودورة الاشتراكات",
+      "activeSubs": "الاشتراكات النشطة",
+      "totalClients": "إجمالي العملاء",
+      "fromActive": "من {{count}} نشطين",
+      "trialsActive": "تجارب نشطة",
+      "convertToPaid": "تحويل لمدفوع",
+      "noneCurrently": "لا يوجد حالياً",
+      "pastDue": "متأخرة",
+      "requireAction": "{{count}} تحتاج إجراء",
+      "allGood": "كل شيء جيد",
+      "activePlans": "الخطط النشطة",
+      "subscribers": "مشترك",
+      "subscribersPlural": "مشتركين",
+      "allSubscriptions": "جميع الاشتراكات",
+      "client": "العميل",
+      "owner": "المالك",
+      "plan": "الخطة",
+      "amount": "المبلغ",
+      "since": "منذ",
+      "noSubs": "لا اشتراكات بعد.",
+      "noMatch": "لا اشتراكات مطابقة."
+    },
+    "audit": {
+      "title": "سجل المراجعة",
+      "description": "سجلات النظام والتتبع",
+      "searchLogs": "بحث السجلات...",
+      "allTypes": "جميع الأنواع",
+      "adminActions": "إجراءات الإدارة",
+      "subscriptions": "الاشتراكات",
+      "authEvents": "أحداث المصادقة",
+      "errors": "أخطاء",
+      "conversions": "التحويلات",
+      "all": "الكل",
+      "timestamp": "الوقت",
+      "type": "النوع",
+      "actor": "الفاعل",
+      "action": "الإجراء",
+      "target": "الهدف",
+      "metadata": "البيانات الوصفية",
+      "noLogs": "لا سجلات بعد. سيتم تسجيل الإجراءات تلقائياً.",
+      "noMatch": "لا سجلات مطابقة للفلاتر."
+    },
+    "settings": {
+      "title": "الإعدادات",
+      "description": "إعدادات المنصة",
+      "general": "عام",
+      "branding": "العلامة التجارية",
+      "billingConfig": "إعدادات الفوترة",
+      "notifications": "الإشعارات",
+      "generalConfig": "الإعدادات العامة",
+      "platformName": "اسم المنصة",
+      "supportEmail": "بريد الدعم",
+      "defaultLanguage": "اللغة الافتراضية",
+      "maintenanceMode": "وضع الصيانة",
+      "maintenanceDesc": "تعطيل الوصول العام مؤقتاً",
+      "platformBranding": "العلامة التجارية للمنصة",
+      "logoUrl": "رابط الشعار",
+      "faviconUrl": "رابط الأيقونة",
+      "primaryColor": "اللون الأساسي",
+      "accentColor": "لون التمييز",
+      "billingConfiguration": "إعدادات الفوترة",
+      "currency": "العملة",
+      "trialDuration": "مدة التجربة (أيام)",
+      "autoSuspend": "تعليق تلقائي عند فشل الدفع",
+      "autoSuspendDesc": "بعد 3 محاولات فاشلة",
+      "paymentReminders": "إرسال تذكيرات الدفع",
+      "paymentRemindersDesc": "قبل 3 أيام من التجديد",
+      "notificationSettings": "إعدادات الإشعارات",
+      "newSignup": "تسجيل عميل جديد",
+      "subUpgrade": "ترقية اشتراك",
+      "paymentFailed": "فشل الدفع",
+      "trialExpiring": "انتهاء التجربة",
+      "clientSuspended": "عميل معلق",
+      "saveChanges": "حفظ التغييرات"
+    }
+  },
+  "hotelNav": {
+    "management": "إدارة الفندق",
+    "dashboard": "لوحة التحكم",
+    "inbox": "البريد الوارد",
+    "reservations": "الحجوزات",
+    "calendar": "التقويم",
+    "rooms": "الغرف",
+    "guests": "الضيوف",
+    "reports": "التقارير",
+    "settings": "الإعدادات",
+    "subscription": "الاشتراك",
+    "microPage": "الصفحة المصغرة",
+    "searchPlaceholder": "بحث في الحجوزات والضيوف والغرف...",
+    "hotelSettings": "إعدادات الفندق",
+    "signOut": "تسجيل الخروج"
+  },
+  "microPage": {
+    "title": "الصفحة المصغرة",
+    "description": "إدارة موقعك المصغر العام وموظف الاستقبال الذكي.",
+    "getStarted": "ابدأ الآن",
+    "getStartedDesc": "أنشئ صفحتك العامة للترويج لعملك، وتوليد طلبات الحجز، ودع موظف استقبال ذكي يجيب على أسئلة الزوار على مدار الساعة.",
+    "createPage": "إنشاء صفحة مصغرة",
+    "creating": "جاري الإنشاء...",
+    "tabs": {
+      "overview": "نظرة عامة",
+      "builder": "المنشئ",
+      "ai": "معرفة الذكاء الاصطناعي",
+      "reservation": "الحجوزات",
+      "preview": "معاينة",
+      "publish": "نشر"
+    },
+    "overview": {
+      "status": "الحالة",
+      "publicUrl": "الرابط العام",
+      "lastUpdated": "آخر تحديث",
+      "published": "منشور",
+      "notYet": "ليس بعد",
+      "quickActions": "إجراءات سريعة",
+      "copyLink": "نسخ الرابط",
+      "linkCopied": "تم نسخ الرابط!",
+      "preview": "معاينة",
+      "views": "المشاهدات",
+      "leads": "العملاء المحتملون",
+      "analyticsSoon": "التحليلات قريباً"
+    },
+    "builder": {
+      "description": "فعّل وأعد ترتيب وحرر أقسام صفحتك.",
+      "save": "حفظ",
+      "saving": "جاري الحفظ...",
+      "collapse": "طي",
+      "edit": "تعديل",
+      "heroTitle": "العنوان",
+      "heroSubtitle": "العنوان الفرعي",
+      "ctaText": "نص الإجراء",
+      "imageUrl": "رابط الصورة",
+      "aboutLabel": "عن عملك",
+      "roomsLabel": "الغرف / العروض (واحد لكل سطر: الاسم | الوصف | السعر)",
+      "amenitiesLabel": "المرافق (مفصولة بفاصلة)",
+      "galleryLabel": "روابط صور المعرض (واحد لكل سطر)",
+      "policiesLabel": "السياسات",
+      "faqLabel": "الأسئلة الشائعة (س | ج، واحد لكل سطر)",
+      "emailLabel": "البريد الإلكتروني",
+      "phoneLabel": "الهاتف",
+      "addressLabel": "العنوان",
+      "aiChatNote": "يتم تضمين أداة الدردشة الذكية تلقائياً في صفحتك. قم بتكوينها في تبويب معرفة الذكاء الاصطناعي.",
+      "noEditableFields": "لا توجد حقول قابلة للتعديل لهذا القسم."
+    },
+    "ai": {
+      "description": "حدد ما يعرفه موظف الاستقبال الذكي.",
+      "syncFromPage": "مزامنة من الصفحة",
+      "synced": "تمت مزامنة محتوى الصفحة مع معرفة الذكاء الاصطناعي!",
+      "structuredInfo": "معلومات منظمة",
+      "businessDescription": "وصف العمل",
+      "location": "الموقع",
+      "amenities": "المرافق (مفصولة بفاصلة)",
+      "roomTypes": "أنواع الغرف (مفصولة بفاصلة)",
+      "pricingInfo": "معلومات الأسعار",
+      "checkInTime": "وقت تسجيل الوصول",
+      "checkOutTime": "وقت تسجيل المغادرة",
+      "policies": "السياسات",
+      "contactInfo": "معلومات الاتصال",
+      "freeTextTitle": "نص حر",
+      "freeTextPlaceholder": "صف عملك بكلماتك الخاصة. سيستخدم الذكاء الاصطناعي هذا للإجابة على الأسئلة...",
+      "aiBehavior": "سلوك الذكاء الاصطناعي",
+      "tone": "النبرة",
+      "toneFriendly": "ودية",
+      "toneProfessional": "مهنية",
+      "responseStyle": "أسلوب الرد",
+      "styleShort": "قصير ومختصر",
+      "styleDetailed": "مفصّل",
+      "salesIntent": "نية البيع",
+      "salesLow": "منخفضة",
+      "salesMedium": "متوسطة",
+      "salesHigh": "عالية"
+    },
+    "reservation": {
+      "description": "اضبط كيف يجمع الذكاء الاصطناعي والنموذج طلبات الحجز.",
+      "fieldsTitle": "الحقول المطلوبة",
+      "required": "إلزامي",
+      "confirmationTitle": "رسالة التأكيد",
+      "whatsappTitle": "رقم واتساب",
+      "whatsappDesc": "أضف رمز الدولة (مثال +966501234567). سيظهر زر واتساب على صفحتك.",
+      "fieldName": "اسم الضيف",
+      "fieldEmail": "البريد الإلكتروني",
+      "fieldPhone": "الهاتف",
+      "fieldDates": "تواريخ الوصول / المغادرة",
+      "fieldGuests": "عدد الضيوف",
+      "fieldNotes": "ملاحظات / طلبات خاصة"
+    },
+    "preview": {
+      "desktop": "سطح المكتب",
+      "mobile": "الجوال"
+    },
+    "publish": {
+      "customUrl": "رابط مخصص",
+      "save": "حفظ",
+      "pathReserved": "هذا المسار محجوز",
+      "pathTaken": "هذا المسار مستخدم بالفعل",
+      "pathInvalid": "أحرف صغيرة وأرقام وشرطات فقط",
+      "pathMinLength": "حرفان على الأقل",
+      "pathPreview": "معاينة",
+      "publishedStatus": "منشور",
+      "draftStatus": "مسودة",
+      "lastPublished": "آخر نشر",
+      "unpublish": "إلغاء النشر",
+      "publishPage": "نشر الصفحة",
+      "publishing": "جاري النشر...",
+      "copied": "تم النسخ!"
+    }
+  }
+}
